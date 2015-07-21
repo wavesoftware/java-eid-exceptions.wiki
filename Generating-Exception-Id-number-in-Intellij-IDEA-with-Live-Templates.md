@@ -10,9 +10,12 @@ To add ability to generate Eid in Intellij IDEA, you can use Live Templates.
 1. Paste `date("yyyyMMdd:HHmmss")` into expression
 ![](http://i.imgur.com/BDhWfo2.png)
 
-That's it. Now inside your code type, and hit Tab after you write `e` character into String literal:
+That's it. Now inside your code type, and hit <kbd>Tab</kbd> after you write `e` character into String literal:
 
 ```java
 throw new EidRuntimeException("e");
 ```
+
+After hitting <kbd>Tab</kbd> key
+
 ![](http://i.imgur.com/2Gm6Vsp.png)
